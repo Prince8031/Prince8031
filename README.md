@@ -1,43 +1,156 @@
-<h1 align="center">Hi 👋, I'm Prince kumar</h1>
-<h3 align="center">CSE Student | AI & Full-Stack Developer | Building Modern Web Applications</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=prince8031&label=Profile%20views&color=0e75b6&style=flat" alt="prince8031" /> </p>
+👋 Hi, I'm Prince Kumar
+💻 Computer Science Engineering Student | 🤖 AI & Full-Stack Developer | 🚀 Open Source Enthusiast
+<p> <a href="https://github.com/Prince8031"> <img src="https://img.shields.io/github/followers/Prince8031?label=Followers&style=for-the-badge&logo=github" alt="GitHub Followers"> </a> <a href="https://github.com/Prince8031?tab=repositories"> <img src="https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github" alt="Repositories"> </a> <a href="mailto:kumarprince3552@gmail.com"> <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"> </a> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=prince8031" alt="prince8031" /></a> </p>
+<p> <a href="https://www.linkedin.com/in/prince-kumar-2550862b9/"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"> </a> <a href="https://github.com/Prince8031"> <img src="https://img.shields.io/badge/GitHub-Prince8031-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"> </a> <a href="https://welcome-to-portfolio-nine.vercel.app/"> <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"> </a> </p>
 
-- 🔭 I’m currently working on [Course Coverage Monitoring System](https://github.com/Prince8031/Course-Coverage-Monitoring-System.git)
+</div>
 
-- 🌱 I’m currently learning **Computer Science Engineering Student | AI & Full-Stack Developer | Open Source Enthusiast**
+🧑‍💻 About Me
+🎓 Computer Science Engineering student
 
-- 👯 I’m looking to collaborate on [Prince-shoes-and-general-store](https://github.com/Prince8031/Prince-shoes-and-general-store.git)
+🤖 Interested in Artificial Intelligence, Machine Learning and modern software development
 
-- 🤝 I’m looking for help with [AI, MERN Stack & Advanced Web Development](https://github.com/Prince8031/expense-tracker-app.git)
+🌐 Building responsive and practical full-stack web applications
 
-- 👨‍💻 All of my projects are available at [https://welcome-to-portfolio-nine.vercel.app/](https://welcome-to-portfolio-nine.vercel.app/)
+🛠️ Working with React, JavaScript, Node.js, MongoDB, Google Apps Script and modern web technologies
 
-- 📝 I regularly write articles on [AI, Web Development & Programming](AI, Web Development & Programming)
+📚 Currently strengthening my skills in AI, MERN Stack, DSA and software engineering
 
-- 💬 Ask me about **C++, Python, JavaScript, React, Node.js, AI & Web Development**
+🚀 I enjoy turning ideas into real-world projects
 
-- 📫 How to reach me **kumarprince3552@gmail.com**
+🤝 Open to collaboration on AI, web development and student-focused projects
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/11DoI9WCP2RPqLXD-nkIAs3HOYMTswU0A/view?usp=drivesdk](https://drive.google.com/file/d/11DoI9WCP2RPqLXD-nkIAs3HOYMTswU0A/view?usp=drivesdk)
+🔭 What I'm Working On
+📚 Course Coverage Monitoring System
+A web-based academic monitoring platform for Students, Teachers and Administrators.
 
-- ⚡ Fun fact **I love building projects and learning new technologies 🚀**
+Highlights:
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/prince-kumar-2550862b9" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="prince-kumar-2550862b9" height="30" width="40" /></a>
-<a href="https://fb.com/princeathghara" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="princeathghara" height="30" width="40" /></a>
-<a href="https://instagram.com/princeathghara" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="princeathghara" height="30" width="40" /></a>
-</p>
+📊 Course and syllabus completion analytics
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+👨‍🏫 Teacher topic coverage tracking
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=prince8031&show_icons=true&locale=en&layout=compact" alt="prince8031" /></p>
+🎓 Student progress dashboard
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=prince8031&show_icons=true&locale=en" alt="prince8031" /></p>
+👨‍💼 Admin management and controls
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=prince8031&" alt="prince8031" /></p>
+📈 Interactive charts and real-time progress monitoring
+
+Tech: Google Apps Script · Google Sheets · HTML · CSS · JavaScript · Chart.js
+
+
+🛠️ Tech Stack
+👨‍💻 Languages
+<p> <img src="https://skillicons.dev/icons?i=cpp,python,java,javascript,html,css" alt="Languages"> </p>
+
+⚛️ Frontend & Backend
+<p> <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,nextjs" alt="Frontend and Backend"> </p>
+
+🤖 AI & Tools
+<p> <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,firebase,vercel" alt="Tools"> </p>
+
+🌱 Currently Learning
+Artificial Intelligence
+Machine Learning
+MERN Stack
+React.js
+Node.js
+MongoDB
+REST APIs
+DSA & Problem Solving
+Git & GitHub
+📊 GitHub Analytics
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Prince8031&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github&theme=github_dark" alt="Prince Kumar's GitHub Stats">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prince8031&layout=compact&langs_count=8&hide_border=true&theme=github_dark" alt="Top Languages">
+
+</div>
+
+🔥 Contribution Streak
+<div align="center">
+
+<img src="https://streak-stats.vercel.app/?user=Prince8031&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak">
+
+</div>
+
+📈 Contribution Activity Graph
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Prince8031&theme=github-compact&hide_border=true&area=true&custom_title=Prince%20Kumar's%20GitHub%20Activity" alt="GitHub Activity Graph">
+
+</div>
+
+⭐ Featured Projects
+<div align="center">
+
+<a href="https://github.com/Prince8031/Course-Coverage-Monitoring-System"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prince8031&repo=Course-Coverage-Monitoring-System&theme=github_dark&hide_border=true" alt="Course Coverage Monitoring System"> </a>
+
+<a href="https://github.com/Prince8031/Prince-shoes-and-general-store"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prince8031&repo=Prince-shoes-and-general-store&theme=github_dark&hide_border=true" alt="Prince Shoes and General Store"> </a>
+
+<a href="https://github.com/Prince8031/expense-tracker-app"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prince8031&repo=expense-tracker-app&theme=github_dark&hide_border=true" alt="Expense Tracker App"> </a>
+
+</div>
+
+🚀 Featured Work
+Project	Description	Stack
+📚 Course Coverage Monitoring System	Academic syllabus and course progress monitoring	Apps Script · Sheets · JS
+👟 Prince Shoes & General Store	Modern e-commerce website for a local store	Next.js · TypeScript
+💰 Expense Tracker App	Modern expense tracking application	React · AI Studio
+🏆 GitHub Achievements
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Prince8031&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub Trophies">
+
+</div>
+
+💬 Ask Me About
+C++ · Python · JavaScript · React · Node.js · AI · MERN Stack · Web Development · Git & GitHub
+
+🤝 Let's Collaborate
+I'm interested in collaborating on:
+
+🤖 AI / ML projects
+
+🌐 Full-stack web applications
+
+🎓 EdTech and student-focused platforms
+
+🚀 Startup and product ideas
+
+🧩 Open-source projects
+
+📫 Connect With Me
+<div align="center">
+
+<a href="mailto:kumarprince3552@gmail.com"> <img src="https://img.shields.io/badge/Email-kumarprince3552%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"> </a>
+
+<a href="https://www.linkedin.com/in/prince-kumar-2550862b9/"> <img src="https://img.shields.io/badge/LinkedIn-Prince%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"> </a>
+
+<a href="https://github.com/Prince8031"> <img src="https://img.shields.io/badge/GitHub-Prince8031-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"> </a>
+
+</div>
+
+🌐 Portfolio
+<div align="center">
+
+<a href="https://welcome-to-portfolio-nine.vercel.app/"> <img src="https://img.shields.io/badge/🚀%20Visit%20My%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"> </a>
+
+</div>
+
+⚡ Fun Fact
+I love building projects, learning new technologies, and turning ideas into real-world applications. 🚀
+
+<div align="center">
+
+💙 Thanks for visiting my profile!
+<img src="https://komarev.com/ghpvc/?username=Prince8031&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views">
+
+Keep Building • Keep Learning • Keep Growing 🚀
+
+</div>
 
