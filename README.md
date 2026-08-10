@@ -38,7 +38,6 @@
 
 🚀 My goal is simple: learn → build → deploy → improve.
 
-🔭 Currently Working On
 
 📚 Course Coverage Monitoring System
 
