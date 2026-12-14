@@ -12,7 +12,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Ideas+into+Real+Products;Full-Stack+Web+Development;Exploring+AI+%26+Machine+Learning;Learn+%E2%86%92+Build+%E2%86%92+Deploy+%E2%86%92+Improve" alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+Ideas+into+Real+Products;Full-Stack+Web+Development;React+%7C+TypeScript+%7C+Node.js+%7C+SQL;Exploring+AI+%26+Machine+Learning;Learn+%E2%86%92+Build+%E2%86%92+Deploy+%E2%86%92+Improve" alt="Typing introduction"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Prince8031/Prince8031/main/assets/profile-banner.jpg" width="720" alt="Prince Kumar at his desk with laptop"/>
 </p>
 
 ---
@@ -21,11 +25,12 @@
 
 <img align="right" width="190" src="https://github.com/Prince8031.png" alt="Prince Kumar GitHub avatar"/>
 
-- 🎓 Computer Science & Engineering student at **Government Engineering College, Sheikhpura**.
+- 🎓 B.Tech CSE (2023–2027) student at **Government Engineering College, Sheikhpura**.
+- 💼 Interned in **Web Development** (InternPe) and **SQL** (Codtech IT Solutions).
 - 💻 Interested in **Full-Stack Development, Artificial Intelligence and Machine Learning**.
-- 🌐 Building practical web applications with modern frontend and backend technologies.
-- 🧠 Strengthening problem-solving skills through **DSA** and software engineering fundamentals.
-- 🚀 I enjoy turning ideas into useful, real-world products.
+- 🌐 Building practical web apps with **React, TypeScript, Node.js and REST APIs**.
+- 🧠 Strengthening problem-solving through **DSA** and software engineering fundamentals.
+- 🎯 Looking for a **Full Stack / Web Development** role where I can build scalable applications.
 
 <br clear="right"/>
 
@@ -34,29 +39,50 @@
 | Area | Focus |
 |---|---|
 | Current direction | Full-Stack Development + AI/ML |
-| Frontend | React, JavaScript, HTML, CSS |
+| Frontend | React, TypeScript, Vite, JavaScript, HTML, CSS |
 | Backend | Node.js, Express.js, REST APIs |
-| Database | MongoDB, MySQL |
-| Languages | C++, Python, Java, JavaScript |
+| Database | MySQL, PostgreSQL, MongoDB, SQL |
+| Languages | C, C++, Java, Python, JavaScript, TypeScript |
 | Tools | Git, GitHub, VS Code, Firebase |
+| Core CS | DSA, OOP, DBMS, Operating Systems |
 
 ## 🛠️ Technology Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,javascript,html,css,react,nodejs,express,mongodb,mysql,firebase,git,github,vscode,vercel&perline=8" alt="Technology stack"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,html,css,react,vite,nodejs,express,mongodb,mysql,postgres,firebase,git,github,vscode,vercel&perline=10" alt="Technology stack"/>
 </p>
 
 ## 🚀 Selected Projects
 
 | Project | What it does | Technologies |
 |---|---|---|
+| **Smart Mess Management System** | Full-stack mess management app with attendance tracking, REST APIs and automated meal records. | TypeScript, React, Node.js |
+| **Image to PDF Converter** | Browser-based utility for image-to-PDF conversion with 12 integrated PDF tools. | React, TypeScript, Vite |
 | [Course Coverage Monitoring System](https://github.com/Prince8031/Course-Coverage-Monitoring-System) | Tracks syllabus and course completion for students, teachers and administrators. | Google Apps Script, Google Sheets, HTML, CSS, JavaScript, Chart.js |
-| [Prince Shoes & General Store](https://github.com/Prince8031/Prince-shoes-and-general-store) | Store website project focused on presenting products and business information. | Web technologies |
-| [Expense Tracker](https://expense-tracker.web.app) | Tracks and organizes personal expenses through a deployed web application. | Web technologies, Firebase |
+| [Expense Tracker](https://expense-tracker.web.app) | Records, categorizes and monitors daily income and expenses through a deployed web app. | HTML, CSS, JavaScript, Firebase |
+| **E-Commerce Website** | Responsive multi-page storefront with product listings and shopping cart. | HTML, CSS, JavaScript |
+| [Prince Shoes & General Store](https://github.com/Prince8031/Prince-shoes-and-general-store) | Store website presenting products and business information. | Web technologies |
+| [Personal Portfolio](https://welcome-to-portfolio-nine.vercel.app/) | Responsive personal portfolio website. | React, Vite |
 
 <p align="center">
   <a href="https://github.com/Prince8031?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/></a>
 </p>
+
+## 💼 Experience
+
+| Role | Company | Duration | What I did |
+|---|---|---|---|
+| SQL Intern | Codtech IT Solutions Pvt. Ltd. | Apr–May 2026 | Six-week internship on SQL projects, relational queries and practical database operations. |
+| Web Development Intern | InternPe | Jun 2025 | Built responsive frontend interfaces and an e-commerce platform. |
+
+## 🏆 Certifications
+
+- 🌐 **Cisco Networking Academy (2026):** Python Essentials 1 • Introduction to Data Science • Introduction to Modern AI • Apply AI: Analyze Customer Reviews
+- 🗄️ **HireSo:** Backend API Engineering with Node.js • SQL for Analytics & Engineering
+- 🎓 **NPTEL (IIT Kharagpur):** Database Management Systems • Introduction to Machine Learning
+- ☁️ **AWS Growth & Operation Certificate** — SparkIIT (2026)
+- 📚 **Spoken Tutorial:** C++, Python, Java, PHP, MySQL, PostgreSQL, Python for Automation, Python for Machine Learning
+- 💰 **NISM:** National Financial Literacy Quiz Certificate
 
 ## 📊 GitHub Analytics
 
@@ -76,10 +102,10 @@
 ## 🎯 Currently Learning
 
 - Artificial Intelligence & Machine Learning
-- MERN Stack and scalable backend development
+- Backend API engineering with Node.js
+- Advanced SQL and database design (MySQL, PostgreSQL)
 - Data Structures & Algorithms
-- REST API design and integration
-- Database design and software engineering
+- Cloud fundamentals (AWS)
 
 ## 🤝 Open to Collaboration
 
