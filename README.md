@@ -1,207 +1,108 @@
+# Prince Kumar
 
-<div align="center">
-
-👋 Hi, I'm Prince Kumar
-
-💻 CSE Student • 🤖 AI & Full-Stack Developer • 🚀 Open Source Enthusiast
-
-<p>
-  <a href="https://github.com/Prince8031">
-    <img src="https://img.shields.io/badge/GitHub-Prince8031-181717?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/prince-kumar-2550862b9/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://welcome-to-portfolio-nine.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="mailto:kumarprince3552@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:1d4ed8,100:06b6d4&text=Prince%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=CSE%20Student%20%7C%20Full-Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=60&descSize=16" width="100%" alt="Prince Kumar — developer banner" />
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=Prince8031&label=Profile%20Views&style=flat" alt="Profile Views">
-
-</div>
-
-🧑‍💻 About Me
-
-🎓 Computer Science Engineering student passionate about building useful software.
-
-🤖 Interested in Artificial Intelligence, Machine Learning, Full-Stack Development and modern technologies.
-
-🌐 I build practical web applications with clean interfaces and real-world functionality.
-
-🛠️ Currently working with C++, Python, JavaScript, React, Node.js, MongoDB, Google Apps Script and Firebase.
-
-📚 Currently improving my skills in AI/ML, MERN Stack, DSA, REST APIs and software engineering.
-
-🚀 My goal is simple: learn → build → deploy → improve.
-
-
-📚 Course Coverage Monitoring System
-
-A web-based academic monitoring platform designed for Students, Teachers and Administrators.
-
-Features
-
-📊 Course & syllabus completion tracking
-
-👨‍🏫 Teacher course coverage management
-
-🎓 Student progress dashboard
-
-👨‍💼 Admin controls
-
-📈 Progress analytics
-
-🔐 Role-based access
-
-Tech Stack: Google Apps Script Google Sheets HTML CSS JavaScript Chart.js
-
-<p>
-<a href="https://github.com/Prince8031/Course-Coverage-Monitoring-System">
-<img src="https://img.shields.io/badge/🔗%20View%20Repository-181717?style=for-the-badge&logo=github" alt="Course Coverage Repository">
-</a>
+<p align="center">
+  <a href="https://github.com/Prince8031"><img src="https://img.shields.io/badge/GitHub-Prince8031-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/prince-kumar-2550862b9/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+  <a href="https://welcome-to-portfolio-nine.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0B1220?style=for-the-badge&logo=vercel" alt="Portfolio"/></a>
+  <a href="mailto:kumarprince3552@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email"/></a>
 </p>
 
-🛠️ Tech Stack
-
-💻 Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,python,java,javascript,html,css" alt="Languages">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Ideas+into+Real+Products;Full-Stack+Web+Development;Exploring+AI+%26+Machine+Learning;Learn+%E2%86%92+Build+%E2%86%92+Deploy+%E2%86%92+Improve" alt="Typing introduction"/>
 </p>
 
-🌐 Web Development
+---
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,nextjs" alt="Web Development">
+## 👨‍💻 About Me
+
+<img align="right" width="190" src="https://github.com/Prince8031.png" alt="Prince Kumar GitHub avatar"/>
+
+- 🎓 Computer Science & Engineering student at **Government Engineering College, Sheikhpura**.
+- 💻 Interested in **Full-Stack Development, Artificial Intelligence and Machine Learning**.
+- 🌐 Building practical web applications with modern frontend and backend technologies.
+- 🧠 Strengthening problem-solving skills through **DSA** and software engineering fundamentals.
+- 🚀 I enjoy turning ideas into useful, real-world products.
+
+<br clear="right"/>
+
+## 🧭 Developer Snapshot
+
+| Area | Focus |
+|---|---|
+| Current direction | Full-Stack Development + AI/ML |
+| Frontend | React, JavaScript, HTML, CSS |
+| Backend | Node.js, Express.js, REST APIs |
+| Database | MongoDB, MySQL |
+| Languages | C++, Python, Java, JavaScript |
+| Tools | Git, GitHub, VS Code, Firebase |
+
+## 🛠️ Technology Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,javascript,html,css,react,nodejs,express,mongodb,mysql,firebase,git,github,vscode,vercel&perline=8" alt="Technology stack"/>
 </p>
 
-🔧 Tools & Platforms
+## 🚀 Selected Projects
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,firebase,vercel" alt="Tools">
+| Project | What it does | Technologies |
+|---|---|---|
+| [Course Coverage Monitoring System](https://github.com/Prince8031/Course-Coverage-Monitoring-System) | Tracks syllabus and course completion for students, teachers and administrators. | Google Apps Script, Google Sheets, HTML, CSS, JavaScript, Chart.js |
+| [Prince Shoes & General Store](https://github.com/Prince8031/Prince-shoes-and-general-store) | Store website project focused on presenting products and business information. | Web technologies |
+| [Expense Tracker](https://expense-tracker.web.app) | Tracks and organizes personal expenses through a deployed web application. | Web technologies, Firebase |
+
+<p align="center">
+  <a href="https://github.com/Prince8031?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/></a>
 </p>
 
-📊 GitHub Analytics
+## 📊 GitHub Analytics
 
-Real GitHub activity is shown below. These values update automatically from your GitHub activity.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Prince8031&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prince8031&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages"/>
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Prince8031&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
+</p>
 
-🔥 Contribution Streak
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Prince8031&bg_color=0d1117&color=58a6ff&line=38bdf8&point=ffffff&area=true&hide_border=true&custom_title=Prince%20Kumar's%20Contribution%20Graph" width="100%" alt="Contribution activity graph"/>
+</p>
 
-<img src="https://streak-stats.demolab.com/?user=Prince8031&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak">
+## 🎯 Currently Learning
 
-<br><br>
+- Artificial Intelligence & Machine Learning
+- MERN Stack and scalable backend development
+- Data Structures & Algorithms
+- REST API design and integration
+- Database design and software engineering
 
-📈 Contribution Activity
+## 🤝 Open to Collaboration
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Prince8031&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true&custom_title=Prince%20Kumar's%20GitHub%20Activity" alt="GitHub Activity Graph">
+I’m interested in collaborating on:
+- 🤖 AI / Machine Learning applications
+- 🌐 Full-stack web applications
+- 🎓 EdTech and student-focused platforms
+- 🌱 Open-source projects and practical product ideas
 
-</div>
+## 📬 Connect With Me
 
-⭐ Featured Projects
+<p align="center">
+  <a href="mailto:kumarprince3552@gmail.com"><img src="https://img.shields.io/badge/Email-kumarprince3552%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/prince-kumar-2550862b9/"><img src="https://img.shields.io/badge/LinkedIn-Prince%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://welcome-to-portfolio-nine.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Prince8031&label=Profile%20Views&color=2563eb&style=flat" alt="Profile views"/>
+</p>
 
-<a href="https://github.com/Prince8031/Course-Coverage-Monitoring-System">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prince8031&repo=Course-Coverage-Monitoring-System&theme=github_dark&hide_border=true" alt="Course Coverage Monitoring System">
-</a>
-
-<a href="https://github.com/Prince8031/Prince-shoes-and-general-store">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Prince8031&repo=Prince-shoes-and-general-store&theme=github_dark&hide_border=true" alt="Prince Shoes and General Store">
-</a>
-
-</div>
-
-📌 More Projects
-
-Project
-
-Description
-
-📚 Course Coverage Monitoring System
-
-Academic course & syllabus monitoring
-
-👟 Prince Shoes & General Store
-
-Store website / e-commerce project
-
-💰 Expense Tracker App
-
-Expense tracking application
-
-➡️ View all repositories
-
-🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Prince8031&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub Trophies">
-
-</div>
-
-🌱 Currently Learning
-
-Artificial Intelligence
-Machine Learning
-MERN Stack
-React.js
-Node.js
-MongoDB
-REST APIs
-Data Structures & Algorithms
-Git & GitHub
-Software Engineering
-
-💬 Ask Me About
-
-C++ • Python • JavaScript • React • Node.js • AI • MERN Stack • Web Development • Git & GitHub
-
-🤝 Let's Collaborate
-
-I'm open to collaborating on:
-
-🤖 AI / Machine Learning projects
-
-🌐 Full-stack web applications
-
-🎓 EdTech / student-focused platforms
-
-🚀 Startup and product ideas
-
-🧩 Open-source projects
-
-📫 Connect With Me
-
-<div align="center">
-
-<a href="mailto:kumarprince3552@gmail.com">
-<img src="https://img.shields.io/badge/Email-kumarprince3552%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
-
-<a href="https://www.linkedin.com/in/prince-kumar-2550862b9/">
-<img src="https://img.shields.io/badge/LinkedIn-Prince%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<a href="https://github.com/Prince8031">
-<img src="https://img.shields.io/badge/GitHub-Prince8031-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-</div>
-
-<div align="center">
-
-⚡ Fun Fact
-
-I love building projects, learning new technologies, and turning ideas into real-world applications. 🚀
-
-<br>
-
-💙 Thanks for visiting my profile!
-
-</div>
+<p align="center">
+  <i>“Learn continuously. Build thoughtfully. Improve every day.”</i>
+  <br/>
+  <b>Thanks for visiting my profile! 💙</b>
+</p>
